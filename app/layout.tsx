@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://knopfauge4.github.io"),
   title: "Palatinate Weddings | Hochzeitsplanung in der Pfalz",
   description: "Individuelle Hochzeitsplanung in der Pfalz, Mainz und Umgebung.",
   icons: { icon: "/media/palatinate-logo.png" },
